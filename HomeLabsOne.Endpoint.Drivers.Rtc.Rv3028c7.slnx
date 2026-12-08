@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/RV-3028-C7_App-Manual.pdf" />
+    <File Path="docs/RV-3028-C7_App-Manual.txt" />
+  </Folder>
   <Project Path="App/HomeLabsOne.Endpoint.Drivers.Rtc.Rv3028c7.App.csproj" Id="867d0942-e1fd-4af8-bcc3-252937bc939e" />
   <Project Path="HomeLabsOne.Endpoint.Drivers.Rtc.Rv3028c7.csproj" />
 </Solution>
