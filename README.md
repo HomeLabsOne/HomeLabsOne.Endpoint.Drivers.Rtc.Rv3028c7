@@ -1,6 +1,6 @@
 # HomeLabsOne.Endpoint.Drivers.Rtc.Rv3028c7
 
-TinyCLR driver for the Micro Crystal RV-3028-C7 real-time clock over I2C.
+Endpoint driver for the Micro Crystal RV-3028-C7 real-time clock over I2C.
 
 ## Requirements
 
